@@ -1,0 +1,40 @@
+{
+    "id": "686f3a6a1ebb1a1a65a91e6b",
+    "name": "Sample T-Shirt",
+    "description": "A comfortable cotton t-shirt.",
+    "price": 19.99,
+    "category": [
+        {
+            "name": "Boy"
+        },
+        {
+            "name": "Men"
+        }
+    ],
+    "stock": 100,
+    "images": [
+        {
+            "url": "https://example.com/images/tshirt.jpg",
+            "alt": "Sample T-Shirt"
+        }
+    ],
+    "sku": "TSHIRT-004",
+    "variable": false,
+    "variants": [
+        {
+            "name": "Size",
+            "values": [
+                { "value": "S" },
+                { "value": "M" },
+                { "value": "L" }
+            ]
+        },
+        {
+            "name": "Color",
+            "values": [
+                { "value": "Red" },
+                { "value": "Blue" }
+            ]
+        }
+    ]
+}

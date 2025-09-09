@@ -1,0 +1,6 @@
+{
+    "name": "laptop",
+    "description": "laptop description",
+    "parent": "",
+    "image" : "https://example.com/images/tshirt.jpg"
+}
